@@ -24,7 +24,7 @@ a { color: inherit; }
 
 /* header: centered logo, dark nav bar below */
 .logo { display: flex; justify-content: center; padding: 1.4rem 1rem; text-decoration: none; }
-.logo svg { height: 64px; width: auto; }
+.logo svg { height: 68px; width: auto; }
 nav { background: var(--bar); position: sticky; top: 0; z-index: 10; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 2.2rem; }
 nav a { display: block; padding: .95rem 0; color: #fff; text-decoration: none; font-size: .8rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; border-bottom: 2px solid transparent; }
