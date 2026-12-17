@@ -3,49 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Litos Maritime</title>
-<meta name="description" content="Litos Maritime is a small trading company in Belgium, sourcing reclaimed teak from Thailand.">
+<title>Litos Maritime | Belgium-based trader</title>
+<meta name="description" content="Litos Maritime is a trading company based in Belgium, connecting suppliers worldwide with buyers in Europe.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><nav>
-  <a class="brand" href="index.html">LITOS MARITIME</a>
-  <a href="index.html" aria-current="page">Home</a>
-  <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
-</nav></header>
-<main>
-  <div class="hero">
-    <svg viewBox="0 0 800 300" role="img" aria-label="Cargo ship at sea">
-      <rect width="800" height="300" fill="#dcebf5"/>
-      <circle cx="660" cy="70" r="34" fill="#f6d98b"/>
-      <!-- containers -->
-      <g>
-        <rect x="250" y="120" width="60" height="32" fill="#9a5b25"/>
-        <rect x="310" y="120" width="60" height="32" fill="#c0392b"/>
-        <rect x="370" y="120" width="60" height="32" fill="#1f5f8b"/>
-        <rect x="430" y="120" width="60" height="32" fill="#9a5b25"/>
-        <rect x="280" y="88" width="60" height="32" fill="#1f5f8b"/>
-        <rect x="340" y="88" width="60" height="32" fill="#9a5b25"/>
-        <rect x="400" y="88" width="60" height="32" fill="#c0392b"/>
-      </g>
-      <!-- bridge -->
-      <rect x="520" y="104" width="70" height="48" fill="#eef2f5"/>
-      <rect x="535" y="84" width="40" height="20" fill="#eef2f5"/>
-      <rect x="542" y="114" width="12" height="10" fill="#12263a"/>
-      <rect x="562" y="114" width="12" height="10" fill="#12263a"/>
-      <!-- hull -->
-      <path d="M170 152 H640 L605 205 H210 Z" fill="#12263a"/>
-      <rect x="205" y="188" width="402" height="8" fill="#c0392b"/>
-      <!-- sea -->
-      <path d="M0 215 Q50 200 100 215 T200 215 T300 215 T400 215 T500 215 T600 215 T700 215 T800 215 V300 H0 Z" fill="#1f5f8b"/>
-      <path d="M0 245 Q50 232 100 245 T200 245 T300 245 T400 245 T500 245 T600 245 T700 245 T800 245 V300 H0 Z" fill="#164a6e"/>
-    </svg>
-  </div>
-  <h1>Reclaimed teak, from Thailand to Europe.</h1>
-  <p>Litos Maritime is a small trading company based in Belgium. We source reclaimed teak planks in Thailand and bring them to European buyers.</p>
-  <p><a href="contact.html">Get in touch</a> or <a href="about.html">read more about us</a>.</p>
-</main>
-<footer>&copy; Litos Maritime, Belgium</footer>
+<header>
+	<a class="logo" href="index.html" aria-label="Litos Maritime home">
+		<svg viewBox="0 0 260 64" role="img" aria-label="Litos Maritime">
+			<g fill="#1d2a44">
+				<path d="M8 40 H56 L49 52 H14 Z"/>
+				<rect x="18" y="28" width="9" height="10"/><rect x="28" y="28" width="9" height="10" fill="#9a5f2c"/><rect x="38" y="28" width="9" height="10"/>
+				<rect x="23" y="17" width="9" height="10" fill="#9a5f2c"/><rect x="33" y="17" width="9" height="10"/>
+			</g>
+			<text x="70" y="33" font-family="Inter, sans-serif" font-size="24" font-weight="800" letter-spacing="3" fill="#1d2a44">LITOS</text>
+			<text x="71" y="52" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" letter-spacing="6.2" fill="#9a5f2c">MARITIME</text>
+		</svg>
+	</a>
+	<nav><ul>
+		<li><a href="index.html" aria-current="page">Home</a></li>
+		<li><a href="about.html">About us</a></li>
+		<li><a href="contact.html">Contact</a></li>
+	</ul></nav>
+</header>
+
+<div class="hero" style="background-image:url('https://images.unsplash.com/photo-1758900348926-cd1ccbc15fef?w=2000&q=70&auto=format&fit=crop')">
+	<div>
+		<h1>Your trading partner, based in Belgium.</h1>
+		<p>We source products from trusted suppliers abroad and bring them to buyers across Europe.</p>
+		<a class="btn" href="#service">Learn more</a>
+	</div>
+</div>
+
+<div class="intro"><div class="wrap">
+	From <strong>sourcing</strong> to <strong>delivery</strong>: one partner for the whole trade.
+</div></div>
+
+<section id="service"><div class="wrap">
+	<h2>How we work</h2>
+	<div class="steps">
+		<div>
+			<svg viewBox="0 0 48 48"><path d="M6 22 24 8l18 14"/><path d="M11 19v21h26V19"/><path d="M20 40V28h8v12"/></svg>
+			<span class="n">Step 1</span>
+			<h3>Sourcing</h3>
+			<p>We find reliable suppliers and the right products, through local partners we know.</p>
+		</div>
+		<div>
+			<svg viewBox="0 0 48 48"><rect x="11" y="6" width="26" height="36" rx="2"/><path d="M17 16h14M17 23h14M17 30h8"/><path d="m27 34 3 3 6-7"/></svg>
+			<span class="n">Step 2</span>
+			<h3>Paperwork</h3>
+			<p>We check origin and quality, and arrange permits, export and customs documents.</p>
+		</div>
+		<div>
+			<svg viewBox="0 0 48 48"><path d="M4 32h40l-5 9H9z"/><rect x="12" y="22" width="8" height="10"/><rect x="20" y="22" width="8" height="10"/><rect x="28" y="22" width="8" height="10"/><path d="M38 32V16h-4"/></svg>
+			<span class="n">Step 3</span>
+			<h3>Shipping</h3>
+			<p>Goods are loaded into containers and shipped to Europe, tracked along the way.</p>
+		</div>
+		<div>
+			<svg viewBox="0 0 48 48"><path d="M24 43s-13-12-13-22a13 13 0 0 1 26 0c0 10-13 22-13 22z"/><circle cx="24" cy="21" r="5"/></svg>
+			<span class="n">Step 4</span>
+			<h3>Delivery</h3>
+			<p>Your order arrives in Belgium, cleared and ready to be picked up or delivered.</p>
+		</div>
+	</div>
+</div></section>
+
+<section class="bg-soft"><div class="wrap split">
+	<img src="https://images.unsplash.com/photo-1649872136245-6070c1a71349?w=1200&q=70&auto=format&fit=crop" alt="Cargo ship at sea" loading="lazy">
+	<div>
+		<h2 class="left">Small, direct, reliable</h2>
+		<p class="muted">Litos Maritime is a young trading company in Belgium. We keep the chain short: we know our suppliers, we handle the paperwork, and you deal with one contact from order to delivery.</p>
+		<p class="muted">We trade a growing range of products. Tell us what you need, or what you have to offer.</p>
+		<a class="btn" href="about.html">About us</a>
+	</div>
+</div></section>
+
+<section class="band" style="background-image:url('https://images.unsplash.com/photo-1613690399151-65ea69478674?w=2000&q=60&auto=format&fit=crop')"><div class="wrap">
+	<h2>Buying or selling?</h2>
+	<p>Buyers and suppliers: we'd like to hear from you.</p>
+	<a class="btn" href="contact.html">Get in touch</a>
+</div></section>
+
+<footer>
+	<div class="wrap cols">
+		<div>
+			<h4>Litos Maritime</h4>
+			<p>Trading company based in Belgium.</p>
+		</div>
+		<div>
+			<h4>Sitemap</h4>
+			<ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li></ul>
+		</div>
+		<div>
+			<h4>Contact</h4>
+			<ul><li><a href="mailto:quinten@litosmaritime.com">quinten@litosmaritime.com</a></li><li><a href="tel:+32467090422">+32 467 09 04 22</a></li></ul>
+		</div>
+	</div>
+	<div class="base"><span>&copy; 2026 Litos Maritime</span><span>Photos: Unsplash</span></div>
+</footer>
 </body>
 </html>
