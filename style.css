@@ -77,6 +77,21 @@ p { margin: 0 0 1rem; }
 .contact dd a:hover { border-color: var(--teak); }
 .contact ul { padding-left: 1.2rem; color: var(--muted); }
 
+/* products */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 900px; margin: 0 auto; }
+.card { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--line); }
+.card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.card > div { padding: 1.4rem 1.5rem 1.6rem; }
+.card h3 { font-size: 1.3rem; }
+.card .more { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--teak); }
+.card:hover { border-color: var(--teak); }
+.card.plain { background: #f6f4f0; justify-content: flex-end; }
+.narrow { max-width: 760px; }
+.lead { font-size: 1.3rem; line-height: 1.6; color: var(--navy); text-align: center; margin: 0; }
+.ticks { list-style: none; padding: 0; margin: 0 auto; max-width: 480px; }
+.ticks li { padding: .8rem 0 .8rem 1.8rem; border-bottom: 1px solid var(--line); position: relative; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 1.25rem; width: 12px; height: 2px; background: var(--teak); }
+
 /* footer */
 footer { background: var(--navy); color: #c9cfdb; font-size: .92rem; }
 footer .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 4rem 1.25rem 3rem; }
@@ -90,7 +105,7 @@ footer .base { border-top: 1px solid rgba(255,255,255,.1); padding: 1.2rem 1.25r
 @media (max-width: 800px) {
 	.steps { grid-template-columns: 1fr 1fr; }
 	.steps.three { grid-template-columns: 1fr; }
-	.split, .contact, footer .cols { grid-template-columns: 1fr; gap: 2rem; }
+	.split, .contact, .cards, footer .cols { grid-template-columns: 1fr; gap: 2rem; }
 	nav ul { gap: 1.4rem; }
 	section { padding: 3.5rem 0; }
 }
