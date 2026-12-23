@@ -100,6 +100,23 @@ nav .sub { display: none; position: absolute; top: 100%; left: 50%; transform: t
 nav .sub a { padding: .6rem 0; text-align: center; border-bottom-width: 1px; }
 nav li:hover > .sub, nav li:focus-within > .sub { display: block; }
 
+.tile { position: relative; display: block; overflow: hidden; color: #fff; text-decoration: none; }
+.tile img { width: 100%; height: 460px; object-fit: cover; transition: transform .6s ease; }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(29,42,68,.85), rgba(29,42,68,0) 55%); }
+.tile-text { position: absolute; left: 2.5rem; bottom: 2.2rem; z-index: 1; }
+.tile-name { display: block; font-size: 2.6rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.1; }
+.tile-sub { display: block; margin-top: .4rem; font-size: 1.05rem; opacity: .9; }
+.tile:hover img { transform: scale(1.03); }
+@media (prefers-reduced-motion: reduce) { .tile img { transition: none; } .tile:hover img { transform: none; } }
+.aside { margin: 2rem 0 0; color: var(--muted); }
+.aside a { color: var(--teak); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+.kinds { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; }
+.kinds img { width: 100%; aspect-ratio: 3/2; object-fit: cover; margin-bottom: 1.6rem; }
+.kinds h2 { font-size: 1.6rem; margin-bottom: .8rem; }
+.spec { width: 100%; max-width: 760px; border-collapse: collapse; }
+.spec th, .spec td { text-align: left; padding: 1rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.spec th { width: 34%; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--teak); padding-top: 1.2rem; }
+
 /* footer */
 footer { background: var(--navy); color: #c9cfdb; font-size: .92rem; }
 footer .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 4rem 1.25rem 3rem; }
@@ -113,7 +130,10 @@ footer .base { border-top: 1px solid rgba(255,255,255,.1); padding: 1.2rem 1.25r
 @media (max-width: 800px) {
 	.steps { grid-template-columns: 1fr 1fr; }
 	.steps.three { grid-template-columns: 1fr; }
-	.split, .contact, .cards, footer .cols { grid-template-columns: 1fr; gap: 2rem; }
+	.split, .contact, .cards, .kinds, footer .cols { grid-template-columns: 1fr; gap: 2rem; }
+	.tile img { height: 320px; }
+	.tile-text { left: 1.4rem; bottom: 1.4rem; }
+	.tile-name { font-size: 2rem; }
 	nav ul { gap: 1.4rem; }
 	section { padding: 3.5rem 0; }
 }
